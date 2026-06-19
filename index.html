@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SerpSnap — Search Results Extractor</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0E1412;
+      color: #c8d4cc;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 60px 20px;
+    }
+    .card {
+      background: #17221e;
+      border: 1px solid #2a3830;
+      border-radius: 14px;
+      max-width: 680px;
+      width: 100%;
+      padding: 48px 52px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .logo-dot {
+      width: 28px;
+      height: 28px;
+      background: linear-gradient(135deg, #3FDD8C, #149459);
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-dot svg { display: block; }
+    .logo-name {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #f0faf4;
+      letter-spacing: -0.3px;
+    }
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #f0faf4;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+    .tagline {
+      font-size: 1rem;
+      color: #7a9e8a;
+      margin-bottom: 36px;
+      line-height: 1.6;
+    }
+    .highlight {
+      background: #1e2e28;
+      border-left: 3px solid #3FDD8C;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 0 0 32px;
+      font-size: 0.93rem;
+      color: #c8d4cc;
+      line-height: 1.65;
+    }
+    h2 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #3FDD8C;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin: 28px 0 12px;
+    }
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: #a8bdb4;
+      line-height: 1.5;
+    }
+    .feature-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #3FDD8C;
+      flex-shrink: 0;
+      margin-top: 6px;
+    }
+    .divider {
+      border: none;
+      border-top: 1px solid #2a3830;
+      margin: 32px 0;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #3FDD8C, #149459);
+      color: #06281A;
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 13px 28px;
+      border-radius: 9px;
+      text-decoration: none;
+      margin-top: 8px;
+      transition: filter 0.2s;
+    }
+    .btn:hover { filter: brightness(1.08); }
+    .meta {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: #4d6b5c;
+    }
+    a { color: #3FDD8C; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      font-size: 0.82rem;
+      color: #4d6b5c;
+      margin-top: 36px;
+      text-align: center;
+    }
+    .footer a { color: #4d6b5c; }
+    .footer a:hover { color: #3FDD8C; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <div class="logo-dot">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+          <circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/>
+          <path d="M16.5 16.5L21 21" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M8 11h6M11 8v6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="logo-name">SerpSnap</span>
+    </div>
+
+    <h1>Snap Google search results in one click</h1>
+    <p class="tagline">Extract organic results, People Also Ask questions, and related searches instantly — no API key, no login, no setup.</p>
+
+    <div class="highlight">
+      SerpSnap collects zero data. Everything happens locally in your browser. No tracking, no servers, no accounts.
+    </div>
+
+    <h2>What It Extracts</h2>
+    <div class="features">
+      <div class="feature"><span class="feature-dot"></span><span><strong style="color:#f0faf4">Top 10 Organic Results</strong> — title and URL for every ranking page</span></div>
+      <div class="feature"><span class="feature-dot"></span><span><strong style="color:#f0faf4">People Also Ask</strong> — all PAA questions from the SERP</span></div>
+      <div class="feature"><span class="feature-dot"></span><span><strong style="color:#f0faf4">People Also Search</strong> — related search terms</span></div>
+    </div>
+
+    <h2>Key Features</h2>
+    <div class="features">
+      <div class="feature"><span class="feature-dot"></span><span>One-click extraction — no manual copying</span></div>
+      <div class="feature"><span class="feature-dot"></span><span>Download as .txt, .md, or .csv</span></div>
+      <div class="feature"><span class="feature-dot"></span><span>Per-section toggles — extract only what you need</span></div>
+      <div class="feature"><span class="feature-dot"></span><span>Dark &amp; light theme</span></div>
+      <div class="feature"><span class="feature-dot"></span><span>Supports 8 Google domains</span></div>
+    </div>
+
+    <hr class="divider" />
+
+    <a class="btn" href="https://chrome.google.com/webstore" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      Add to Chrome — It's Free
+    </a>
+    <p class="meta">Version 1.1 &nbsp;·&nbsp; Manifest v3 &nbsp;·&nbsp; No permissions beyond active tab</p>
+
+    <p class="footer">
+      <a href="privacy_policy.html">Privacy Policy</a>
+      &nbsp;·&nbsp;
+      SerpSnap — Search Results Extractor
+    </p>
+  </div>
+</body>
+</html>
